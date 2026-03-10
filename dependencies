@@ -1,0 +1,7 @@
+# Frontend
+cd client
+npm install
+
+# Backend (in another terminal)
+cd ../server
+npm install
